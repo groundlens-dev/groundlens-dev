@@ -1,24 +1,29 @@
 <div align="center">
 
-<img src="assets/groundlens_diagram.png" alt="The LLM answer and its passages go through GroundLens first, then an LLM judge, then human review. A policy decides, and every check leaves a signed record.">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/groundlens-dev/groundlens/main/docs/assets/groundlens-light.png">
+  <img src="https://raw.githubusercontent.com/groundlens-dev/groundlens/main/docs/assets/groundlens_header.png" alt="GroundLens" width="640">
+</picture>
+
+# Deterministic Verification Engine
+
+[![PyPI](https://img.shields.io/pypi/v/groundlens?color=226592)](https://pypi.org/project/groundlens/)
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/groundlens-dev/groundlens/badge)](https://scorecard.dev/viewer/?uri=github.com/groundlens-dev/groundlens)
+[![SLSA](https://slsa.dev/images/gh-badge-level3.svg)](https://slsa.dev)
 
 <br>
 
-# Guardrails for LLM answers
+<p align="center"><b>Guardrails for AI-generated answers</b></p>
+<p align="center">Check figures, dates and structured fields against sources. Apply your policy and keep signed evidence for AI assurance and governance.</p>
 
-<a href="https://pypi.org/project/groundlens/"><img src="https://img.shields.io/pypi/v/groundlens?color=1a4fd6" alt="PyPI"></a>
-<a href="https://github.com/groundlens-dev/groundlens/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="Apache-2.0"></a>
-<a href="https://scorecard.dev/viewer/?uri=github.com/groundlens-dev/groundlens"><img src="https://api.securityscorecards.dev/projects/github.com/groundlens-dev/groundlens/badge" alt="OpenSSF Scorecard"></a>
-<a href="https://slsa.dev"><img src="https://slsa.dev/images/gh-badge-level3.svg" alt="SLSA 3"></a>
+<table align="center">
+  <tr><th>77%</th><th>10.6 ms</th><th>0 tokens</th></tr>
+  <tr><td>Incorrect answers flagged</td><td>Median latency</td><td>LLM usage per check</td></tr>
+</table>
+<p align="center"><sub><a href="#measured-on">FinQA · GroundLens 6.0.5</a> · 189 answers · 17 of 22 incorrect answers flagged for review or rejected. Verification only.</sub></p>
 
-</div>
-
-<br>
-
-<p align="center">GroundLens checks an LLM answer</p>
-<p align="center">against its sources without a model,</p>
-<p align="center">decides PASS, REVIEW or FAIL under </p>
-<p align="center">your policy, and keeps a signed record.</p>
+<p align="center"><a href="#verify-a-record">Try a ticket</a> · <a href="https://github.com/groundlens-dev/groundlens/blob/main/BENCHMARKS.md">7.0 evaluation</a></p>
 
 
 ## Why Groundlens
